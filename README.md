@@ -10,7 +10,7 @@ Brazilian tech creator and digital artist.
 - 🌐 Website: https://promoontech.com.br
 - ▶️ YouTube: https://www.youtube.com/@PromoOnTech
 - 📸 Instagram: https://www.instagram.com/promoontech3
-- 📌 Pinterest: (seu link)
+- 📌 [Pinterest: https://br.pinterest.com/promoontech
 - 🖌️ Art blog: https://desaniversario.blogspot.com
 - 𝕏 X: https://x.com/luizfernandomvi
 
